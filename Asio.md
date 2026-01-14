@@ -1,3 +1,5 @@
+Return to [Technical considerations](https://github.com/Lilianbazantay/r-type/wiki/Technical-benchmark-and-considerations)
+
 # Asio - Benchmark
 
 ## Overview
