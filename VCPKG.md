@@ -1,3 +1,5 @@
+Return to [Technical considerations](https://github.com/Lilianbazantay/r-type/wiki/technical-benchmark-and-consideration)
+
 # vcpkg — Technology Benchmark & Justification
 
 ## Overview
